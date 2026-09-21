@@ -16,7 +16,7 @@ laravel --version
 If the system cannot find the `laravel` command, the global Composer binaries need to be added to your system's `PATH`. Run these two commands:
 
 ```bash
-# 1. Append the Composer binary path to your .bashrc file
+
 echo 'export PATH="HOME/.config/composer/vendor/bin:PATH"' >> ~/.bashrc
 
 # 2. Apply the changes immediately to your current terminal session
