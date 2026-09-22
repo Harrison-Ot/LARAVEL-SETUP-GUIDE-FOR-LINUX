@@ -36,7 +36,7 @@ laravel new my-laravel-app
 ```
 
 ### Option B: Using Composer Directly
-If you prefer not to use the global installer, use Composer to fetch the  structure:
+If you prefer not to use the global use Composer to fetch the  structure:
 ```bash
 composer create-project laravel/laravel my-laravel-app
 ```
