@@ -57,3 +57,5 @@ php artisan serve
 
 Open your browser and navigate to: **`http://127.0.0.1:8000`**
 
+TO enable google passwords on any email just enable two step verification.
+
