@@ -45,7 +45,7 @@ composer create-project laravel/laravel my-laravel-app
 
 ## 🏃‍♂️ Step 3: Running the Application
 
-After generating your project, navigate into the directory and spin up the local development server:
+After generating your project, navigate into the directory and spin up the local  server:
 
 ```bash
 # Move into the project directory
